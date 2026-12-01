@@ -440,35 +440,6 @@
     },
     {
       "directors": [
-        "杨阳"
-      ],
-      "rate": "7.4",
-      "cover_x": 5102,
-      "star": "35",
-      "title": "醉梦",
-      "url": "https://movie.douban.com/subject/37042229/",
-      "casts": [
-        "刘诗诗",
-        "李乃文",
-        "胡先煦",
-        "黄小蕾",
-        "陈永胜"
-      ],
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936594830.webp",
-      "id": "37042229",
-      "cover_y": 9071,
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2936750912.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2936750912.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2936750912/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2936750912/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2936750912.jpg' -o '2936750912.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/37042229/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/319702/",
-      "trailer_title": "醉梦 预告片2：概念版 (中文字幕)",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37042229_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37042229_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/319702/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37042229_trailer.mp4' -o trailer.mp4"
-    },
-    {
-      "directors": [
         "董润年"
       ],
       "rate": "6.1",
@@ -498,33 +469,93 @@
     },
     {
       "directors": [
-        "成红",
-        "赵大牛"
+        "杨阳"
       ],
-      "rate": "6.6",
-      "cover_x": 4000,
+      "rate": "7.4",
+      "cover_x": 5102,
       "star": "35",
-      "title": "走马上任",
-      "url": "https://movie.douban.com/subject/36942992/",
+      "title": "醉梦",
+      "url": "https://movie.douban.com/subject/37042229/",
       "casts": [
-        "王小利",
-        "蒋依杉",
-        "葛珊珊",
-        "程野",
-        "赵本山"
+        "刘诗诗",
+        "李乃文",
+        "胡先煦",
+        "黄小蕾",
+        "陈永胜"
       ],
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2922760095.webp",
-      "id": "36942992",
-      "cover_y": 7111,
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2937706570.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2937706570.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2937706570/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2937706570/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2937706570.jpg' -o '2937706570.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/36942992/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/318267/",
-      "trailer_title": "走马上任 预告片 (中文字幕)",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36942992_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36942992_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/318267/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36942992_trailer.mp4' -o trailer.mp4"
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936594830.webp",
+      "id": "37042229",
+      "cover_y": 9071,
+      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2936750912.jpg",
+      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2936750912.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2936750912/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2936750912/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2936750912.jpg' -o '2936750912.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/37042229/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/319702/",
+      "trailer_title": "醉梦 预告片2：概念版 (中文字幕)",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37042229_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37042229_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/319702/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37042229_trailer.mp4' -o trailer.mp4"
+    },
+    {
+      "directors": [
+        "丽贝卡·加特沃德"
+      ],
+      "rate": "8.3",
+      "cover_x": 2000,
+      "star": "40",
+      "title": "翠鸟谋杀案",
+      "url": "https://movie.douban.com/subject/37218278/",
+      "casts": [
+        "莱丝利·曼维尔",
+        "蒂姆·迈克穆兰",
+        "杰米·布莱克利",
+        "派翠西亚·霍吉",
+        "马克·博纳尔"
+      ],
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935049923.webp",
+      "id": "37218278",
+      "cover_y": 3000,
+      "horizontal_cover": "https://img9.doubanio.com/view/photo/l/public/p2937447006.jpg",
+      "horizontal_cover_composed": "https://img9.doubanio.com/view/photo/l/public/p2937447006.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2937447006/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2937447006/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img9.doubanio.com/view/photo/l/public/p2937447006.jpg' -o '2937447006.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/37218278/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/326076/",
+      "trailer_title": "翠鸟谋杀案 电视版",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37218278_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37218278_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/326076/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37218278_trailer.mp4' -o trailer.mp4"
+    },
+    {
+      "directors": [
+        "周星驰",
+        "秦鹏飞",
+        "林子聪",
+        "卢正雨"
+      ],
+      "rate": "5.9",
+      "cover_x": 1800,
+      "star": "30",
+      "title": "功夫女足",
+      "url": "https://movie.douban.com/subject/36452545/",
+      "casts": [
+        "张小斐",
+        "迪丽热巴",
+        "张艺兴",
+        "刘嘉玲",
+        "佐藤健"
+      ],
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860063.webp",
+      "id": "36452545",
+      "cover_y": 2875,
+      "horizontal_cover": "https://img2.doubanio.com/view/photo/l/public/p2934353871.jpg",
+      "horizontal_cover_composed": "https://img2.doubanio.com/view/photo/l/public/p2934353871.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2934353871/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2934353871/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img2.doubanio.com/view/photo/l/public/p2934353871.jpg' -o '2934353871.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/36452545/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/325275/",
+      "trailer_title": "功夫女足 预告片5：“周星驰，回来了！”版 (中文字幕)",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36452545_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36452545_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/325275/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36452545_trailer.mp4' -o trailer.mp4"
     },
     {
       "directors": [
@@ -554,35 +585,6 @@
       "trailer_video_url": null,
       "trailer_video_composed": null,
       "trailer_download_command": null
-    },
-    {
-      "directors": [
-        "大卫·弗兰科尔"
-      ],
-      "rate": "6.3",
-      "cover_x": 4050,
-      "star": "30",
-      "title": "穿普拉达的女王2",
-      "url": "https://movie.douban.com/subject/36956594/",
-      "casts": [
-        "梅丽尔·斯特里普",
-        "安妮·海瑟薇",
-        "艾米莉·布朗特",
-        "斯坦利·图齐",
-        "贾斯汀·塞洛克斯"
-      ],
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930952195.webp",
-      "id": "36956594",
-      "cover_y": 6006,
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2931986759.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2931986759.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2931986759/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2931986759/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2931986759.jpg' -o '2931986759.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/36956594/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/321135/",
-      "trailer_title": "穿普拉达的女王2 其它预告片",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36956594_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36956594_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/321135/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36956594_trailer.mp4' -o trailer.mp4"
     }
   ]
 }
