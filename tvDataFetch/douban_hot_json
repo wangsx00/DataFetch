@@ -60,6 +60,36 @@
     },
     {
       "directors": [
+        "王裕仁",
+        "林宇昂"
+      ],
+      "rate": "7.7",
+      "cover_x": 1080,
+      "star": "40",
+      "title": "凡人修仙传 年番4",
+      "url": "https://movie.douban.com/subject/37457082/",
+      "casts": [
+        "钱文青",
+        "李诗萌",
+        "青泯邑",
+        "李世荣",
+        "李昕"
+      ],
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937733578.webp",
+      "id": "37457082",
+      "cover_y": 1920,
+      "horizontal_cover": "https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg",
+      "horizontal_cover_composed": "https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2933600005/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2933600005/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg' -o '2933600005.jpg'",
+      "trailer_page_url": null,
+      "trailer_detail_url": null,
+      "trailer_title": null,
+      "trailer_video_url": null,
+      "trailer_video_composed": null,
+      "trailer_download_command": null
+    },
+    {
+      "directors": [
         "牟正洋"
       ],
       "rate": "8.2",
@@ -411,35 +441,6 @@
     },
     {
       "directors": [
-        "秦榛"
-      ],
-      "rate": "6.5",
-      "cover_x": 1700,
-      "star": "35",
-      "title": "尚公主",
-      "url": "https://movie.douban.com/subject/35861007/",
-      "casts": [
-        "孟子义",
-        "李昀锐",
-        "吴汉坤",
-        "全伊伦",
-        "李孝谦"
-      ],
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936873942.webp",
-      "id": "35861007",
-      "cover_y": 3022,
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2929543450.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2929543450.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2929543450/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2929543450/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2929543450.jpg' -o '2929543450.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/35861007/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/326580/",
-      "trailer_title": "尚公主 先行版 (中文字幕)",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35861007_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35861007_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/326580/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35861007_trailer.mp4' -o trailer.mp4"
-    },
-    {
-      "directors": [
         "董润年"
       ],
       "rate": "6.1",
@@ -527,6 +528,35 @@
     },
     {
       "directors": [
+        "秦榛"
+      ],
+      "rate": "6.5",
+      "cover_x": 1700,
+      "star": "35",
+      "title": "尚公主",
+      "url": "https://movie.douban.com/subject/35861007/",
+      "casts": [
+        "孟子义",
+        "李昀锐",
+        "吴汉坤",
+        "全伊伦",
+        "李孝谦"
+      ],
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936873942.webp",
+      "id": "35861007",
+      "cover_y": 3022,
+      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2929543450.jpg",
+      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2929543450.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2929543450/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2929543450/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2929543450.jpg' -o '2929543450.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/35861007/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/326580/",
+      "trailer_title": "尚公主 先行版 (中文字幕)",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35861007_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35861007_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/326580/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35861007_trailer.mp4' -o trailer.mp4"
+    },
+    {
+      "directors": [
         "周星驰",
         "秦鹏飞",
         "林子聪",
@@ -556,35 +586,6 @@
       "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36452545_trailer.mp4",
       "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36452545_trailer.mp4",
       "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/325275/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36452545_trailer.mp4' -o trailer.mp4"
-    },
-    {
-      "directors": [
-        "于淼"
-      ],
-      "rate": "7.8",
-      "cover_x": 5906,
-      "star": "40",
-      "title": "余红旧事",
-      "url": "https://movie.douban.com/subject/37560173/",
-      "casts": [
-        "马伊琍",
-        "王佳佳",
-        "张哲华",
-        "向涵之",
-        "付航"
-      ],
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936223841.webp",
-      "id": "37560173",
-      "cover_y": 10498,
-      "horizontal_cover": "https://img2.doubanio.com/view/photo/l/public/p2936354861.jpg",
-      "horizontal_cover_composed": "https://img2.doubanio.com/view/photo/l/public/p2936354861.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2936354861/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2936354861/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img2.doubanio.com/view/photo/l/public/p2936354861.jpg' -o '2936354861.jpg'",
-      "trailer_page_url": null,
-      "trailer_detail_url": null,
-      "trailer_title": null,
-      "trailer_video_url": null,
-      "trailer_video_composed": null,
-      "trailer_download_command": null
     }
   ]
 }
