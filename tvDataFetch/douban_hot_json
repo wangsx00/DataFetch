@@ -30,6 +30,35 @@
       "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/325665/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35811064_trailer.mp4' -o trailer.mp4"
     },
     {
+      "id": "37069655",
+      "title": "云初令",
+      "rate": "",
+      "star": "0",
+      "url": "https://movie.douban.com/subject/37069655/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936060033.webp",
+      "cover_x": 5906,
+      "cover_y": 10498,
+      "directors": [
+        "朱锐斌"
+      ],
+      "casts": [
+        "虞书欣",
+        "张云龙",
+        "张天阳",
+        "曾宥臻",
+        "邵芸"
+      ],
+      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2928936818.jpg",
+      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2928936818.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2928936818/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2928936818/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2928936818.jpg' -o '2928936818.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/37069655/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/327009/",
+      "trailer_title": "云初令 预告片：定档版 (中文字幕)",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37069655_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37069655_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/327009/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37069655_trailer.mp4' -o trailer.mp4"
+    },
+    {
       "id": "36449466",
       "title": "此刻的生活",
       "rate": "",
@@ -88,64 +117,6 @@
       "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35235320_trailer.mp4",
       "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35235320_trailer.mp4",
       "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/322507/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35235320_trailer.mp4' -o trailer.mp4"
-    },
-    {
-      "id": "37069655",
-      "title": "云初令",
-      "rate": "",
-      "star": "0",
-      "url": "https://movie.douban.com/subject/37069655/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936060033.webp",
-      "cover_x": 5906,
-      "cover_y": 10498,
-      "directors": [
-        "朱锐斌"
-      ],
-      "casts": [
-        "虞书欣",
-        "张云龙",
-        "张天阳",
-        "曾宥臻",
-        "邵芸"
-      ],
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2928936818.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2928936818.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2928936818/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2928936818/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2928936818.jpg' -o '2928936818.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/37069655/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/327009/",
-      "trailer_title": "云初令 预告片：定档版 (中文字幕)",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37069655_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37069655_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/327009/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37069655_trailer.mp4' -o trailer.mp4"
-    },
-    {
-      "directors": [
-        "牟正洋"
-      ],
-      "rate": "8.2",
-      "cover_x": 2078,
-      "star": "40",
-      "title": "八仙！",
-      "url": "https://movie.douban.com/subject/36882191/",
-      "casts": [
-        "陈浩",
-        "李绍哲",
-        "立冬",
-        "果子哥哥",
-        "董天弋"
-      ],
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934074566.webp",
-      "id": "36882191",
-      "cover_y": 3000,
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2934381293.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2934381293.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2934381293/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2934381293/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2934381293.jpg' -o '2934381293.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/36882191/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/325264/",
-      "trailer_title": "八仙！ 其它预告片5：“走对圈子跟对人”特别版 (中文字幕)",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36882191_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36882191_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/325264/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36882191_trailer.mp4' -o trailer.mp4"
     },
     {
       "id": "37667015",
@@ -208,6 +179,64 @@
     },
     {
       "directors": [
+        "牟正洋"
+      ],
+      "rate": "8.2",
+      "cover_x": 2078,
+      "star": "40",
+      "title": "八仙！",
+      "url": "https://movie.douban.com/subject/36882191/",
+      "casts": [
+        "陈浩",
+        "李绍哲",
+        "立冬",
+        "果子哥哥",
+        "董天弋"
+      ],
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934074566.webp",
+      "id": "36882191",
+      "cover_y": 3000,
+      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2934381293.jpg",
+      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2934381293.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2934381293/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2934381293/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2934381293.jpg' -o '2934381293.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/36882191/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/325264/",
+      "trailer_title": "八仙！ 其它预告片5：“走对圈子跟对人”特别版 (中文字幕)",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36882191_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36882191_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/325264/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36882191_trailer.mp4' -o trailer.mp4"
+    },
+    {
+      "id": "37816990",
+      "title": "现在就出发 第四季",
+      "rate": "8.0",
+      "star": "40",
+      "url": "https://movie.douban.com/subject/37816990/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936261227.webp",
+      "cover_x": 2250,
+      "cover_y": 4167,
+      "directors": [
+        "王海龙"
+      ],
+      "casts": [
+        "沈腾",
+        "白敬亭",
+        "贾冰",
+        "胡先煦",
+        "王安宇"
+      ],
+      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2937359947.jpg",
+      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2937359947.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2937359947/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2937359947/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2937359947.jpg' -o '2937359947.jpg'",
+      "trailer_page_url": null,
+      "trailer_detail_url": null,
+      "trailer_title": null,
+      "trailer_video_url": null,
+      "trailer_video_composed": null,
+      "trailer_download_command": null
+    },
+    {
+      "directors": [
         "蓝鸿春"
       ],
       "rate": "9.3",
@@ -265,33 +294,33 @@
       "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/326021/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37508847_trailer.mp4' -o trailer.mp4"
     },
     {
-      "id": "37816990",
-      "title": "现在就出发 第四季",
-      "rate": "8.0",
-      "star": "40",
-      "url": "https://movie.douban.com/subject/37816990/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936261227.webp",
-      "cover_x": 2250,
-      "cover_y": 4167,
       "directors": [
-        "王海龙"
+        "德斯汀·丹尼尔·克雷顿"
       ],
+      "rate": "7.7",
+      "cover_x": 3000,
+      "star": "40",
+      "title": "蜘蛛侠：崭新之日",
+      "url": "https://movie.douban.com/subject/36246195/",
       "casts": [
-        "沈腾",
-        "白敬亭",
-        "贾冰",
-        "胡先煦",
-        "王安宇"
+        "汤姆·霍兰德",
+        "赞达亚",
+        "萨迪·辛克",
+        "雅各布·贝塔隆",
+        "马克·鲁法洛"
       ],
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2937359947.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2937359947.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2937359947/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2937359947/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2937359947.jpg' -o '2937359947.jpg'",
-      "trailer_page_url": null,
-      "trailer_detail_url": null,
-      "trailer_title": null,
-      "trailer_video_url": null,
-      "trailer_video_composed": null,
-      "trailer_download_command": null
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.webp",
+      "id": "36246195",
+      "cover_y": 4445,
+      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2934677427.jpg",
+      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2934677427.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2934677427/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2934677427/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2934677427.jpg' -o '2934677427.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/36246195/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/321551/",
+      "trailer_title": "蜘蛛侠：崭新之日 其它预告片5",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36246195_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36246195_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/321551/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36246195_trailer.mp4' -o trailer.mp4"
     },
     {
       "directors": [
@@ -324,33 +353,34 @@
       "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/324081/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/35010610_trailer.mp4' -o trailer.mp4"
     },
     {
+      "id": "36155994",
+      "title": "多喜一家人",
+      "rate": "5.5",
+      "star": "30",
+      "url": "https://movie.douban.com/subject/36155994/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.webp",
+      "cover_x": 1872,
+      "cover_y": 3328,
       "directors": [
-        "德斯汀·丹尼尔·克雷顿"
+        "傅东育",
+        "赵小溪"
       ],
-      "rate": "7.7",
-      "cover_x": 3000,
-      "star": "40",
-      "title": "蜘蛛侠：崭新之日",
-      "url": "https://movie.douban.com/subject/36246195/",
       "casts": [
-        "汤姆·霍兰德",
-        "赞达亚",
-        "萨迪·辛克",
-        "雅各布·贝塔隆",
-        "马克·鲁法洛"
+        "梁冠华",
+        "蒋欣",
+        "李光洁",
+        "杨采钰",
+        "冯嘉怡"
       ],
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934276912.webp",
-      "id": "36246195",
-      "cover_y": 4445,
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2934677427.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2934677427.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2934677427/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2934677427/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2934677427.jpg' -o '2934677427.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/36246195/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/321551/",
-      "trailer_title": "蜘蛛侠：崭新之日 其它预告片5",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36246195_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36246195_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/321551/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36246195_trailer.mp4' -o trailer.mp4"
+      "horizontal_cover": null,
+      "horizontal_cover_composed": null,
+      "download_command": null,
+      "trailer_page_url": "https://movie.douban.com/subject/36155994/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/326845/",
+      "trailer_title": "多喜一家人 预告片：定档版 (中文字幕)",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36155994_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36155994_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/326845/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36155994_trailer.mp4' -o trailer.mp4"
     },
     {
       "id": "27296651",
@@ -441,34 +471,33 @@
       "trailer_download_command": null
     },
     {
+      "id": "37021936",
+      "title": "想你了",
+      "rate": "6.8",
+      "star": "35",
+      "url": "https://movie.douban.com/subject/37021936/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2933938761.webp",
+      "cover_x": 2700,
+      "cover_y": 4197,
       "directors": [
-        "王裕仁",
-        "林宇昂"
+        "麻赢心"
       ],
-      "rate": "7.7",
-      "cover_x": 1080,
-      "star": "40",
-      "title": "凡人修仙传 年番4",
-      "url": "https://movie.douban.com/subject/37457082/",
       "casts": [
-        "钱文青",
-        "李诗萌",
-        "青泯邑",
-        "李世荣",
-        "李昕"
+        "章若楠",
+        "金靖",
+        "任彬",
+        "李孝谦",
+        "仁科"
       ],
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937733578.webp",
-      "id": "37457082",
-      "cover_y": 1920,
-      "horizontal_cover": "https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg",
-      "horizontal_cover_composed": "https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2933600005/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2933600005/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg' -o '2933600005.jpg'",
-      "trailer_page_url": null,
-      "trailer_detail_url": null,
-      "trailer_title": null,
-      "trailer_video_url": null,
-      "trailer_video_composed": null,
-      "trailer_download_command": null
+      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2934282523.jpg",
+      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2934282523.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2934282523/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2934282523/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2934282523.jpg' -o '2934282523.jpg'",
+      "trailer_page_url": "https://movie.douban.com/subject/37021936/trailer",
+      "trailer_detail_url": "https://movie.douban.com/trailer/325268/",
+      "trailer_title": "想你了 其它预告片3：DV特别视频 (中文字幕)",
+      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37021936_trailer.mp4",
+      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37021936_trailer.mp4",
+      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/325268/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37021936_trailer.mp4' -o trailer.mp4"
     },
     {
       "directors": [
@@ -492,6 +521,36 @@
       "horizontal_cover": "https://img9.doubanio.com/view/photo/l/public/p2936706206.jpg",
       "horizontal_cover_composed": "https://img9.doubanio.com/view/photo/l/public/p2936706206.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2936706206/",
       "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2936706206/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img9.doubanio.com/view/photo/l/public/p2936706206.jpg' -o '2936706206.jpg'",
+      "trailer_page_url": null,
+      "trailer_detail_url": null,
+      "trailer_title": null,
+      "trailer_video_url": null,
+      "trailer_video_composed": null,
+      "trailer_download_command": null
+    },
+    {
+      "directors": [
+        "王裕仁",
+        "林宇昂"
+      ],
+      "rate": "7.7",
+      "cover_x": 1080,
+      "star": "40",
+      "title": "凡人修仙传 年番4",
+      "url": "https://movie.douban.com/subject/37457082/",
+      "casts": [
+        "钱文青",
+        "李诗萌",
+        "青泯邑",
+        "李世荣",
+        "李昕"
+      ],
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937733578.webp",
+      "id": "37457082",
+      "cover_y": 1920,
+      "horizontal_cover": "https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg",
+      "horizontal_cover_composed": "https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2933600005/",
+      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2933600005/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img9.doubanio.com/view/photo/l/public/p2933600005.jpg' -o '2933600005.jpg'",
       "trailer_page_url": null,
       "trailer_detail_url": null,
       "trailer_title": null,
@@ -527,65 +586,6 @@
       "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37191789_trailer.mp4",
       "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37191789_trailer.mp4",
       "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/326504/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37191789_trailer.mp4' -o trailer.mp4"
-    },
-    {
-      "id": "36155994",
-      "title": "多喜一家人",
-      "rate": "5.5",
-      "star": "30",
-      "url": "https://movie.douban.com/subject/36155994/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.webp",
-      "cover_x": 1872,
-      "cover_y": 3328,
-      "directors": [
-        "傅东育",
-        "赵小溪"
-      ],
-      "casts": [
-        "梁冠华",
-        "蒋欣",
-        "李光洁",
-        "杨采钰",
-        "冯嘉怡"
-      ],
-      "horizontal_cover": null,
-      "horizontal_cover_composed": null,
-      "download_command": null,
-      "trailer_page_url": "https://movie.douban.com/subject/36155994/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/326845/",
-      "trailer_title": "多喜一家人 预告片：定档版 (中文字幕)",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36155994_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36155994_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/326845/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/36155994_trailer.mp4' -o trailer.mp4"
-    },
-    {
-      "id": "37021936",
-      "title": "想你了",
-      "rate": "6.8",
-      "star": "35",
-      "url": "https://movie.douban.com/subject/37021936/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2933938761.webp",
-      "cover_x": 2700,
-      "cover_y": 4197,
-      "directors": [
-        "麻赢心"
-      ],
-      "casts": [
-        "章若楠",
-        "金靖",
-        "任彬",
-        "李孝谦",
-        "仁科"
-      ],
-      "horizontal_cover": "https://img3.doubanio.com/view/photo/l/public/p2934282523.jpg",
-      "horizontal_cover_composed": "https://img3.doubanio.com/view/photo/l/public/p2934282523.jpg@User-Agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36@Referer=https://movie.douban.com/photos/photo/2934282523/",
-      "download_command": "curl -L -H 'Referer: https://movie.douban.com/photos/photo/2934282523/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://img3.doubanio.com/view/photo/l/public/p2934282523.jpg' -o '2934282523.jpg'",
-      "trailer_page_url": "https://movie.douban.com/subject/37021936/trailer",
-      "trailer_detail_url": "https://movie.douban.com/trailer/325268/",
-      "trailer_title": "想你了 其它预告片3：DV特别视频 (中文字幕)",
-      "trailer_video_url": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37021936_trailer.mp4",
-      "trailer_video_composed": "https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37021936_trailer.mp4",
-      "trailer_download_command": "curl -L -H 'Referer: https://movie.douban.com/trailer/325268/' -H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36' 'https://raw.githubusercontent.com/wangsx00/DataFetch/assets/37021936_trailer.mp4' -o trailer.mp4"
     }
   ]
 }
